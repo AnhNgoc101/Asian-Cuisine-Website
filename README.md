@@ -1,6 +1,5 @@
 # 🍜 Asian Cuisine Website
 
-# 🍜 Asian Cuisine Website
 
 Hệ thống Website giới thiệu, quảng bá và quản lý văn hóa ẩm thực đặc trưng của các quốc gia Châu Á. Dự án cung cấp giao diện trực quan cho người dùng khám phá món ăn, tìm kiếm công thức chế biến và hỗ trợ quản trị viên quản lý danh mục ẩm thực hiệu quả.
 
